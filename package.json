@@ -2,7 +2,7 @@
   "name": "totoro-paradise",
   "type": "module",
   "version": "2.0.4-rev.2",
-  "packageManager": "pnpm@8.15.5",
+  "packageManager": "pnpm@12.26.0",
   "author": "BeiyanYunyi & Clansty",
   "license": "AGPL-3.0-or-later",
   "engines": {
@@ -46,24 +46,5 @@
     "unocss": "^66.11.0",
     "vitest": "^5.0.5",
     "vue-tsc": "^3.3.13"
-  },
-  "pnpm": {
-    "overrides": {
-      "cross-spawn": "^7.0.6",
-      "glob@>=9.0.0 <14.0.2": "14.0.3",
-      "has": "npm:@nolyfill/has@latest",
-      "hasown": "npm:@nolyfill/hasown@latest",
-      "isarray": "npm:@nolyfill/isarray@latest",
-      "katex": "0.18.2",
-      "minimatch@<11.0.1": "11.0.3",
-      "nanoid": "^5.1.5",
-      "node-forge@<1.4.2": "1.4.2",
-      "picomatch@>=4.0.0 <4.0.4": "4.0.7",
-      "serialize-javascript@<7.1.3": "7.1.4",
-      "side-channel": "npm:@nolyfill/side-channel@latest",
-      "source-map-js": "1.2.2",
-      "tinypool": "2.1.2",
-      "undici": "^7.10.0"
-    }
   }
 }

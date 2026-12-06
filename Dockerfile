@@ -3,8 +3,8 @@
 # no emulation.
 FROM --platform=$BUILDPLATFORM node:26-alpine AS build
 WORKDIR /usr/src/app
-RUN npm install -g pnpm@8.15.5
-COPY package.json pnpm-lock.yaml .npmrc ./
+RUN npm install -g pnpm@12.26.0
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
 # postinstall runs `nuxt prepare`, which needs no sources; the layer is reused until the lockfile changes.
 RUN pnpm install --frozen-lockfile
 COPY . .
